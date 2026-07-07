@@ -1,0 +1,30 @@
+# ---------- Python ----------
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.pytest_cache/
+
+# ---------- Node / React ----------
+node_modules/
+dist/
+dist-ssr/
+
+# ---------- VS Code ----------
+.vscode/
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Student Photos ----------
+backend/data/student_photos/
+
+# ---------- Build ----------
+build/
